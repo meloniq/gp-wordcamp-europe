@@ -1,0 +1,7 @@
+<?xml version="1.0"?>
+<ruleset name="GP WordCamp Europe">
+	<description>GP WordCamp Europe rules for PHP_CodeSniffer</description>
+
+	<rule ref="WordPress">
+	</rule>
+</ruleset>
