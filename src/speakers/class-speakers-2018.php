@@ -19,7 +19,7 @@ class Speakers_2018 {
 	 *
 	 * @return array Array of speakers.
 	 */
-	public static function get_data() {
+	public static function get_data(): array {
 		$data = array(
 			// Friday, June 15th, 2018.
 			array(
@@ -31,11 +31,19 @@ class Speakers_2018 {
 				'talk' => 'JavaScript APIs in WordPress',
 			),
 			array(
-				'name' => 'The Gutenberg Team, Matías Ventura',
+				'name' => 'Matías Ventura',
 				'talk' => 'Roundtable with the Gutenberg team',
 			),
 			array(
-				'name' => 'Thorsten Frommen, Giuseppe Mazzapica, Carl Alexander',
+				'name' => 'Thorsten Frommen',
+				'talk' => 'An Introduction to Unit Testing (for WordPress)',
+			),
+			array(
+				'name' => 'Giuseppe Mazzapica',
+				'talk' => 'An Introduction to Unit Testing (for WordPress)',
+			),
+			array(
+				'name' => 'Carl Alexander',
 				'talk' => 'An Introduction to Unit Testing (for WordPress)',
 			),
 			array(
@@ -79,7 +87,11 @@ class Speakers_2018 {
 				'talk' => 'Improving your internal linking structure',
 			),
 			array(
-				'name' => 'Rian Rietveld, Sami Keijonen',
+				'name' => 'Rian Rietveld',
+				'talk' => 'Testing web accessibility for designers, developers and content managers',
+			),
+			array(
+				'name' => 'Sami Keijonen',
 				'talk' => 'Testing web accessibility for designers, developers and content managers',
 			),
 			array(
@@ -87,7 +99,11 @@ class Speakers_2018 {
 				'talk' => 'Making Security Simple for Plugin Developers',
 			),
 			array(
-				'name' => 'Alain Schlesser, David Mosterd',
+				'name' => 'Alain Schlesser',
+				'talk' => 'Dependency Injection and Design Patterns in Real Life',
+			),
+			array(
+				'name' => 'David Mosterd',
 				'talk' => 'Dependency Injection and Design Patterns in Real Life',
 			),
 
@@ -105,7 +121,11 @@ class Speakers_2018 {
 				'talk' => 'Follow these 10 steps to become a freelancer with WordPress',
 			),
 			array(
-				'name' => 'Francesco Canovi, Marco Chiesi',
+				'name' => 'Francesco Canovi',
+				'talk' => 'Once upon a time, there was a plugin…',
+			),
+			array(
+				'name' => 'Marco Chiesi',
 				'talk' => 'Once upon a time, there was a plugin…',
 			),
 
@@ -163,7 +183,11 @@ class Speakers_2018 {
 				'talk' => 'Financial Forecasting for WordPress Product Businesses',
 			),
 			array(
-				'name' => 'Julien Melissas, Zac Gordon',
+				'name' => 'Julien Melissas',
+				'talk' => '(Gutenberg) Block Development with React',
+			),
+			array(
+				'name' => 'Zac Gordon',
 				'talk' => '(Gutenberg) Block Development with React',
 			),
 			array(
@@ -176,11 +200,19 @@ class Speakers_2018 {
 			),
 
 			array(
-				'name' => 'Thierry Muller, Alberto Medina',
+				'name' => 'Thierry Muller',
 				'talk' => 'Progressive WordPress Themes',
 			),
 			array(
-				'name' => 'Michael Selander, Libby Barker',
+				'name' => 'Alberto Medina',
+				'talk' => 'Progressive WordPress Themes',
+			),
+			array(
+				'name' => 'Michael Selander',
+				'talk' => 'Press, Publish, React',
+			),
+			array(
+				'name' => 'Libby Barker',
 				'talk' => 'Press, Publish, React',
 			),
 
@@ -243,7 +275,11 @@ class Speakers_2018 {
 			),
 
 			array(
-				'name' => 'Sherry Walling, Karim Marucchi',
+				'name' => 'Sherry Walling',
+				'talk' => 'Going from freelancing to building a team',
+			),
+			array(
+				'name' => 'Karim Marucchi',
 				'talk' => 'Going from freelancing to building a team',
 			),
 			array(

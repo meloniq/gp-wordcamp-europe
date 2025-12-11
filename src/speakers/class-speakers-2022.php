@@ -19,7 +19,7 @@ class Speakers_2022 {
 	 *
 	 * @return array Array of speakers.
 	 */
-	public static function get_data() {
+	public static function get_data(): array {
 		$data = array(
 			// 3 June 2022.
 			array(
@@ -111,7 +111,23 @@ class Speakers_2022 {
 				'talk' => 'The what, why & how of code reviews',
 			),
 			array(
-				'name' => 'Devin Walker, Joshua Strebel, Marieke van de Rakt, Shane Pearlman, Taeke Reijenga',
+				'name' => 'Devin Walker',
+				'talk' => 'Acquisitions in WordPress',
+			),
+			array(
+				'name' => 'Joshua Strebel',
+				'talk' => 'Acquisitions in WordPress',
+			),
+			array(
+				'name' => 'Marieke van de Rakt',
+				'talk' => 'Acquisitions in WordPress',
+			),
+			array(
+				'name' => 'Shane Pearlman',
+				'talk' => 'Acquisitions in WordPress',
+			),
+			array(
+				'name' => 'Taeke Reijenga',
 				'talk' => 'Acquisitions in WordPress',
 			),
 			array(
@@ -169,7 +185,11 @@ class Speakers_2022 {
 				'talk' => 'Design for conversions: how to be more profitable by putting people first',
 			),
 			array(
-				'name' => 'Adam Silverstein, Justin Ahinon',
+				'name' => 'Adam Silverstein',
+				'talk' => 'Optimize your WordPress (Session Full)',
+			),
+			array(
+				'name' => 'Justin Ahinon',
 				'talk' => 'Optimize your WordPress (Session Full)',
 			),
 			array(
@@ -197,11 +217,39 @@ class Speakers_2022 {
 				'talk' => 'Growing the WordPress design system',
 			),
 			array(
-				'name' => 'Simon Kraft, Flavia Bernárdez, Ronald Gijsel, Erika Ellacott, Ana Garcia López, Laura Sacco',
+				'name' => 'Simon Kraft',
 				'talk' => 'Building a Sustainable Community through Meetups',
 			),
 			array(
-				'name' => 'Matias Ventura, Matt Mullenweg, Josepha Haden Chomphosy',
+				'name' => 'Flavia Bernárdez',
+				'talk' => 'Building a Sustainable Community through Meetups',
+			),
+			array(
+				'name' => 'Ronald Gijsel',
+				'talk' => 'Building a Sustainable Community through Meetups',
+			),
+			array(
+				'name' => 'Erika Ellacott',
+				'talk' => 'Building a Sustainable Community through Meetups',
+			),
+			array(
+				'name' => 'Ana Garcia López',
+				'talk' => 'Building a Sustainable Community through Meetups',
+			),
+			array(
+				'name' => 'Laura Sacco',
+				'talk' => 'Building a Sustainable Community through Meetups',
+			),
+			array(
+				'name' => 'Matias Ventura',
+				'talk' => 'In Conversation: Matt, Matias and Josepha',
+			),
+			array(
+				'name' => 'Matt Mullenweg',
+				'talk' => 'In Conversation: Matt, Matias and Josepha',
+			),
+			array(
+				'name' => 'Josepha Haden Chomphosy',
 				'talk' => 'In Conversation: Matt, Matias and Josepha',
 			),
 		);

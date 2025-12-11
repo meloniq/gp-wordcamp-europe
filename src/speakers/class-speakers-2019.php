@@ -19,7 +19,7 @@ class Speakers_2019 {
 	 *
 	 * @return array Array of speakers.
 	 */
-	public static function get_data() {
+	public static function get_data(): array {
 		$data = array(
 			// Friday 21 June, 2019.
 			array(
@@ -283,7 +283,11 @@ class Speakers_2019 {
 			),
 
 			array(
-				'name' => 'Jesse van de Hulsbeek, Marieke van de Rakt',
+				'name' => 'Jesse van de Hulsbeek',
+				'talk' => 'How to engage your online audience: Lessons from the field of education',
+			),
+			array(
+				'name' => 'Marieke van de Rakt',
 				'talk' => 'How to engage your online audience: Lessons from the field of education',
 			),
 			array(

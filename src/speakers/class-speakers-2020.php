@@ -19,7 +19,7 @@ class Speakers_2020 {
 	 *
 	 * @return array Array of speakers.
 	 */
-	public static function get_data() {
+	public static function get_data(): array {
 		$data = array(
 			// Friday, 5 June, 2020.
 

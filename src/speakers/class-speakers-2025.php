@@ -19,7 +19,7 @@ class Speakers_2025 {
 	 *
 	 * @return array Array of speakers.
 	 */
-	public static function get_data() {
+	public static function get_data(): array {
 		$data = array(
 			// June 6, 2025.
 			array(
@@ -35,7 +35,11 @@ class Speakers_2025 {
 				'talk' => 'How to make your website more sustainable',
 			),
 			array(
-				'name' => 'Elin Krauer, Luzi Stadler',
+				'name' => 'Elin Krauer',
+				'talk' => 'Teen Meets Veteran: Two Perspectives on WordPress',
+			),
+			array(
+				'name' => 'Luzi Stadler',
 				'talk' => 'Teen Meets Veteran: Two Perspectives on WordPress',
 			),
 			array(
@@ -217,7 +221,11 @@ class Speakers_2025 {
 				'talk' => 'Turning Stories into Brands: The Blueprint for Women Entrepreneurs on WordPress',
 			),
 			array(
-				'name' => 'Mary Hubbard, Matt Mullenweg',
+				'name' => 'Mary Hubbard',
+				'talk' => 'Fireside chat with Mary Hubbard and Matt Mullenweg',
+			),
+			array(
+				'name' => 'Matt Mullenweg',
 				'talk' => 'Fireside chat with Mary Hubbard and Matt Mullenweg',
 			),
 		);
