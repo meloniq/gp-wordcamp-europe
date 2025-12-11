@@ -75,6 +75,78 @@ class Speakers {
 	}
 
 	/**
+	 * Get quantity of speakers by year.
+	 *
+	 * @param int $year Year of the event.
+	 *
+	 * @return int Quantity of speakers for the given year.
+	 */
+	public static function get_speakers_quantity_by_year( int $year ): int {
+		$data = self::get_data_by_year( $year );
+
+		$speakers = array();
+		foreach ( $data as $speaker ) {
+			// Use speaker name as key to avoid duplicates.
+			$speakers[ $speaker['name'] ] = $speaker['name'];
+		}
+
+		return count( $speakers );
+	}
+
+	/**
+	 * Get total quantity of speakers.
+	 *
+	 * @return int Total quantity of speakers.
+	 */
+	public static function get_speakers_total_quantity(): int {
+		$data = self::get_data();
+
+		$speakers = array();
+		foreach ( $data as $speaker ) {
+			// Use speaker name as key to avoid duplicates.
+			$speakers[ $speaker['name'] ] = $speaker['name'];
+		}
+
+		return count( $speakers );
+	}
+
+	/**
+	 * Get quantity of talks by year.
+	 *
+	 * @param int $year Year of the event.
+	 *
+	 * @return int Quantity of talks for the given year.
+	 */
+	public static function get_talks_quantity_by_year( int $year ): int {
+		$data = self::get_data_by_year( $year );
+
+		$talks = array();
+		foreach ( $data as $speaker ) {
+			// Use talk title as key to avoid duplicates.
+			$talks[ $speaker['talk'] ] = $speaker['talk'];
+		}
+
+		return count( $talks );
+	}
+
+	/**
+	 * Get total quantity of talks.
+	 *
+	 * @return int Total quantity of talks.
+	 */
+	public static function get_talks_total_quantity(): int {
+		$data = self::get_data();
+
+		$talks = array();
+		foreach ( $data as $speaker ) {
+			// Use talk title as key to avoid duplicates.
+			$talks[ $speaker['talk'] ] = $speaker['talk'];
+		}
+
+		return count( $talks );
+	}
+
+	/**
 	 * Include speaker classes.
 	 *
 	 * @return void
