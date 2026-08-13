@@ -19,7 +19,7 @@ class Speakers_2013 {
 	 *
 	 * @return array Array of speakers.
 	 */
-	public static function get_data() {
+	public static function get_data(): array {
 		$data = array(
 			// Saturday, October 5th, 2013.
 			array(
@@ -63,12 +63,32 @@ class Speakers_2013 {
 				'talk' => 'Unlocking Enterprise with WordPress',
 			),
 			array(
-				'name' => 'Kirsten Schelper, Elisabeth Hölzl',
+				'name' => 'Kirsten Schelper',
+				'talk' => 'Developing WordPress Themes with Git',
+			),
+			array(
+				'name' => 'Elisabeth Hölzl',
 				'talk' => 'Developing WordPress Themes with Git',
 			),
 
 			array(
-				'name' => 'Remkus de Vries, Tom Willmot, Simon Dickson, Arnstein Larsen, Noel Tock',
+				'name' => 'Remkus de Vries',
+				'talk' => 'Running a European WordPress Development Agency',
+			),
+			array(
+				'name' => 'Tom Willmot',
+				'talk' => 'Running a European WordPress Development Agency',
+			),
+			array(
+				'name' => 'Simon Dickson',
+				'talk' => 'Running a European WordPress Development Agency',
+			),
+			array(
+				'name' => 'Arnstein Larsen',
+				'talk' => 'Running a European WordPress Development Agency',
+			),
+			array(
+				'name' => 'Noel Tock',
 				'talk' => 'Running a European WordPress Development Agency',
 			),
 			array(
@@ -81,7 +101,11 @@ class Speakers_2013 {
 				'talk' => 'From plugin developer to running a successful WordPress business: A ManageWP Case Study',
 			),
 			array(
-				'name' => 'Marko Heijnen, Mike Schroder',
+				'name' => 'Marko Heijnen',
+				'talk' => 'Perfect Your Images Using WordPress',
+			),
+			array(
+				'name' => 'Mike Schroder',
 				'talk' => 'Perfect Your Images Using WordPress',
 			),
 
@@ -146,7 +170,15 @@ class Speakers_2013 {
 			),
 
 			array(
-				'name' => 'Simon Wheatley, Frank Bültge, Amir Helzer',
+				'name' => 'Simon Wheatley',
+				'talk' => 'The State of Multilingual WordPress',
+			),
+			array(
+				'name' => 'Frank Bültge',
+				'talk' => 'The State of Multilingual WordPress',
+			),
+			array(
+				'name' => 'Amir Helzer',
 				'talk' => 'The State of Multilingual WordPress',
 			),
 			array(
@@ -154,10 +186,6 @@ class Speakers_2013 {
 				'talk' => 'Learn from my mistakes, don’t make them: The Business of WordPress',
 			),
 
-			array(
-				'name' => 'Simon Wheatley, Frank Bültge, Amir Helzer',
-				'talk' => 'The State of Multilingual WordPress',
-			),
 			array(
 				'name' => 'Joost de Valk',
 				'talk' => 'The Victory of the Commons',

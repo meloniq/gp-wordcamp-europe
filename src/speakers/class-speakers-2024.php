@@ -19,11 +19,15 @@ class Speakers_2024 {
 	 *
 	 * @return array Array of speakers.
 	 */
-	public static function get_data() {
+	public static function get_data(): array {
 		$data = array(
 			// Day 1 - June 14, 2024.
 			array(
-				'name' => 'Joost de Valk & Juliette Reinders Folmer',
+				'name' => 'Joost de Valk',
+				'talk' => 'Keynote: Sustainable open source is the future',
+			),
+			array(
+				'name' => 'Juliette Reinders Folmer',
 				'talk' => 'Keynote: Sustainable open source is the future',
 			),
 			array(
@@ -55,7 +59,11 @@ class Speakers_2024 {
 				'talk' => 'The art of product',
 			),
 			array(
-				'name' => 'Erika Gili & Luis Rosales',
+				'name' => 'Erika Gili',
+				'talk' => 'Legacy to Block: an indepth look at migrating a legacy website to Gutenberg',
+			),
+			array(
+				'name' => 'Luis Rosales',
 				'talk' => 'Legacy to Block: an indepth look at migrating a legacy website to Gutenberg',
 			),
 			array(
@@ -63,7 +71,11 @@ class Speakers_2024 {
 				'talk' => 'SEO WooCommerce: let’s get that traffic, a B2B use case',
 			),
 			array(
-				'name' => 'Elena Panciera & Chiara Pennetta',
+				'name' => 'Elena Panciera',
+				'talk' => 'Digital and linguistic accessibility techniques and strategies for deaf people',
+			),
+			array(
+				'name' => 'Chiara Pennetta',
 				'talk' => 'Digital and linguistic accessibility techniques and strategies for deaf people',
 			),
 			array(
@@ -95,7 +107,11 @@ class Speakers_2024 {
 				'talk' => 'The power is nothing without controls – let Linux tools and WP-CLI do the work for you',
 			),
 			array(
-				'name' => 'Katie Keith & Matt Cromwell',
+				'name' => 'Katie Keith',
+				'talk' => 'We spoke with over 50 different WordPress product owners. Here’s what we learned.',
+			),
+			array(
+				'name' => 'Matt Cromwell',
 				'talk' => 'We spoke with over 50 different WordPress product owners. Here’s what we learned.',
 			),
 			array(
@@ -133,7 +149,11 @@ class Speakers_2024 {
 				'talk' => 'Practical Techniques for Sustainable Web Development with WordPress',
 			),
 			array(
-				'name' => 'Siobhan McKeown & Dee Teal',
+				'name' => 'Siobhan McKeown',
+				'talk' => 'Fixing the ladder: getting more women into leadership at WordPress businesses',
+			),
+			array(
+				'name' => 'Dee Teal',
 				'talk' => 'Fixing the ladder: getting more women into leadership at WordPress businesses',
 			),
 			array(

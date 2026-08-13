@@ -19,7 +19,7 @@ class Speakers_2021 {
 	 *
 	 * @return array Array of speakers.
 	 */
-	public static function get_data() {
+	public static function get_data(): array {
 		$data = array(
 			// Monday 7 June, 2021.
 			array(
@@ -27,7 +27,11 @@ class Speakers_2021 {
 				'talk' => 'How Agile WordPress project management helps in improving productivity?',
 			),
 			array(
-				'name' => 'Pedro Fonseca, Abha Thakor',
+				'name' => 'Pedro Fonseca',
+				'talk' => 'Why contributing could be for you',
+			),
+			array(
+				'name' => 'Abha Thakor',
 				'talk' => 'Why contributing could be for you',
 			),
 			array(
@@ -59,11 +63,19 @@ class Speakers_2021 {
 				'talk' => 'Conversation with Matthias Pfefferle of Ionos',
 			),
 			array(
-				'name' => 'Rian Rietveld, Morgan Kay',
+				'name' => 'Rian Rietveld',
 				'talk' => 'Enhancing the accessibility of a plugin, a use case',
 			),
 			array(
-				'name' => 'Taco Verdonschot, Angela Jin',
+				'name' => 'Morgan Kay',
+				'talk' => 'Enhancing the accessibility of a plugin, a use case',
+			),
+			array(
+				'name' => 'Taco Verdonschot',
+				'talk' => '10 ice-breakers and energisers for online events',
+			),
+			array(
+				'name' => 'Angela Jin',
 				'talk' => '10 ice-breakers and energisers for online events',
 			),
 			array(
@@ -83,7 +95,15 @@ class Speakers_2021 {
 				'talk' => 'Conversation with Adam Warner of GoDaddy Pro',
 			),
 			array(
-				'name' => 'Grzegorz Ziółkowsk, Milana Cap, Koen Van den Wijngaert',
+				'name' => 'Grzegorz Ziółkowski',
+				'talk' => 'Full Site Editing',
+			),
+			array(
+				'name' => 'Milana Cap',
+				'talk' => 'Full Site Editing',
+			),
+			array(
+				'name' => 'Koen Van den Wijngaert',
 				'talk' => 'Full Site Editing',
 			),
 			array(
@@ -97,7 +117,11 @@ class Speakers_2021 {
 				'talk' => 'Fostering community intentionally',
 			),
 			array(
-				'name' => 'Tor-Bjorn Fjellner, Theodoros Gkitsos',
+				'name' => 'Tor-Bjorn Fjellner',
+				'talk' => 'Getting started translating WordPress, themes, and plugins into different languages',
+			),
+			array(
+				'name' => 'Theodoros Gkitsos',
 				'talk' => 'Getting started translating WordPress, themes, and plugins into different languages',
 			),
 			array(
@@ -149,7 +173,19 @@ class Speakers_2021 {
 				'talk' => 'Blazing fast block development',
 			),
 			array(
-				'name' => 'Ben Dwyer, Raitis Sevelis, Imran Sayed, Daisy Olsen',
+				'name' => 'Ben Dwyer',
+				'talk' => 'The future of WordPress themes',
+			),
+			array(
+				'name' => 'Raitis Sevelis',
+				'talk' => 'The future of WordPress themes',
+			),
+			array(
+				'name' => 'Imran Sayed',
+				'talk' => 'The future of WordPress themes',
+			),
+			array(
+				'name' => 'Daisy Olsen',
 				'talk' => 'The future of WordPress themes',
 			),
 			array(
@@ -163,7 +199,15 @@ class Speakers_2021 {
 				'talk' => 'Effective tips to establishing and maintaining successful partnerships',
 			),
 			array(
-				'name' => 'Hari Shanker, Hauwa Abashiya, Courtney Robertson',
+				'name' => 'Hari Shanker',
+				'talk' => 'Help shape content on Learn WordPress',
+			),
+			array(
+				'name' => 'Hauwa Abashiya',
+				'talk' => 'Help shape content on Learn WordPress',
+			),
+			array(
+				'name' => 'Courtney Robertson',
 				'talk' => 'Help shape content on Learn WordPress',
 			),
 			array(
@@ -187,7 +231,11 @@ class Speakers_2021 {
 				'talk' => 'All code is legacy code',
 			),
 			array(
-				'name' => 'Abha Thakor, Christopher Churchill',
+				'name' => 'Abha Thakor',
+				'talk' => 'How contributors make WordPress',
+			),
+			array(
+				'name' => 'Christopher Churchill',
 				'talk' => 'How contributors make WordPress',
 			),
 			array(

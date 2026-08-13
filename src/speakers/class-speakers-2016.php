@@ -19,7 +19,7 @@ class Speakers_2016 {
 	 *
 	 * @return array Array of speakers.
 	 */
-	public static function get_data() {
+	public static function get_data(): array {
 		$data = array(
 			// Friday, June 24th, 2016.
 			array(

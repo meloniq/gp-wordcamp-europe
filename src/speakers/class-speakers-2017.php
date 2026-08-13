@@ -19,7 +19,7 @@ class Speakers_2017 {
 	 *
 	 * @return array Array of speakers.
 	 */
-	public static function get_data() {
+	public static function get_data(): array {
 		$data = array(
 			// Friday, June 16th, 2017.
 			array(
@@ -55,11 +55,35 @@ class Speakers_2017 {
 				'talk' => '3 Gifts My Users Gave Me',
 			),
 			array(
-				'name' => 'Jenny Wong, Pascal Birchler, Rahul Bansal, Alice Still',
+				'name' => 'Jenny Wong',
 				'talk' => 'Lightning Talks – Contributing to WordPress',
 			),
 			array(
-				'name' => 'Monique Dubbelman, Dario Jazbec Hrvatin, Jen Miller, Syed Balkhi',
+				'name' => 'Pascal Birchler',
+				'talk' => 'Lightning Talks – Contributing to WordPress',
+			),
+			array(
+				'name' => 'Rahul Bansal',
+				'talk' => 'Lightning Talks – Contributing to WordPress',
+			),
+			array(
+				'name' => 'Alice Still',
+				'talk' => 'Lightning Talks – Contributing to WordPress',
+			),
+			array(
+				'name' => 'Monique Dubbelman',
+				'talk' => 'Lightning Talks – Content',
+			),
+			array(
+				'name' => 'Dario Jazbec Hrvatin',
+				'talk' => 'Lightning Talks – Content',
+			),
+			array(
+				'name' => 'Jen Miller',
+				'talk' => 'Lightning Talks – Content',
+			),
+			array(
+				'name' => 'Syed Balkhi',
 				'talk' => 'Lightning Talks – Content',
 			),
 			array(
@@ -121,11 +145,35 @@ class Speakers_2017 {
 				'talk' => 'Selfish Accessibility',
 			),
 			array(
-				'name' => 'Ivelina Dimova, Oleksandr Strikha, Borek Bernard, Yoav Farhi',
+				'name' => 'Ivelina Dimova',
 				'talk' => 'Lightning Talks – Development',
 			),
 			array(
-				'name' => 'Thabo Tswana, Marco Calicchia, Alice Orru, Tom Greenwood',
+				'name' => 'Oleksandr Strikha',
+				'talk' => 'Lightning Talks – Development',
+			),
+			array(
+				'name' => 'Borek Bernard',
+				'talk' => 'Lightning Talks – Development',
+			),
+			array(
+				'name' => 'Yoav Farhi',
+				'talk' => 'Lightning Talks – Development',
+			),
+			array(
+				'name' => 'Thabo Tswana',
+				'talk' => 'Lightning Talks – Inspire',
+			),
+			array(
+				'name' => 'Marco Calicchia',
+				'talk' => 'Lightning Talks – Inspire',
+			),
+			array(
+				'name' => 'Alice Orru',
+				'talk' => 'Lightning Talks – Inspire',
+			),
+			array(
+				'name' => 'Tom Greenwood',
 				'talk' => 'Lightning Talks – Inspire',
 			),
 			array(

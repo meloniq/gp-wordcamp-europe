@@ -19,7 +19,7 @@ class Speakers_2023 {
 	 *
 	 * @return array Array of speakers.
 	 */
-	public static function get_data() {
+	public static function get_data(): array {
 		$data = array(
 			// Day 1.
 			array(
